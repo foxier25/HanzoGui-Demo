@@ -1,0 +1,32 @@
+{
+  "name": "hanzogui-demo",
+  "version": "1.0.0",
+  "description": "Example project demonstrating hanzogui 7.0 with white-label configuration",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "hanzogui": "7.0.0",
+    "@hanzogui/core": "7.0.0",
+    "@hanzogui/theme": "7.0.0",
+    "@hanzogui/button": "7.0.0",
+    "@hanzogui/card": "7.0.0",
+    "@hanzogui/input": "7.0.0",
+    "@hanzogui/text": "7.0.0",
+    "@hanzogui/stacks": "7.0.0",
+    "@hanzogui/avatar": "7.0.0",
+    "@hanzogui/tabs": "7.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0"
+  }
+}
