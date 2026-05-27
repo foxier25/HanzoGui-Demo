@@ -5,7 +5,7 @@
  * This bridges the white-label config with the UI framework.
  */
 
-import { createTamagui, createTokens, createTheme } from 'hanzogui'
+import { createHanzogui, createTokens } from 'hanzogui'
 import brandConfig, { type BrandConfig } from '../config/brand.config'
 
 // Convert brand config to hanzogui tokens
@@ -100,7 +100,7 @@ function createBrandTokens(brand: BrandConfig) {
 const tokens = createBrandTokens(brandConfig)
 
 // Dark theme (default for this brand)
-const darkTheme = createTheme({
+const darkTheme = {
   background: tokens.color.background,
   backgroundHover: tokens.color.backgroundSubtle,
   backgroundPress: tokens.color.surface,
@@ -122,10 +122,10 @@ const darkTheme = createTheme({
   primary: tokens.color.primary,
   secondary: tokens.color.secondary,
   accent: tokens.color.accent,
-})
+}
 
 // Light theme variant
-const lightTheme = createTheme({
+const lightTheme = {
   background: '#FFFFFF',
   backgroundHover: '#F5F6FC',
   backgroundPress: '#E8ECFB',
@@ -146,10 +146,10 @@ const lightTheme = createTheme({
   primary: tokens.color.primary,
   secondary: tokens.color.secondary,
   accent: tokens.color.accent,
-})
+}
 
 // Create the hanzogui config
-export const config = createTamagui({
+export const config = createHanzogui({
   tokens,
   themes: {
     dark: darkTheme,

@@ -10,11 +10,9 @@ import { Button, styled } from 'hanzogui'
 // Primary button - uses $primary from theme
 export const PrimaryButton = styled(Button, {
   backgroundColor: '$primary',
-  color: '$textInverse',
   borderRadius: '$md',
   paddingHorizontal: '$4',
   paddingVertical: '$3',
-  fontWeight: '600',
 
   hoverStyle: {
     backgroundColor: '$primaryHover',
@@ -54,11 +52,9 @@ export const PrimaryButton = styled(Button, {
 // Secondary button
 export const SecondaryButton = styled(Button, {
   backgroundColor: '$secondary',
-  color: '$text',
   borderRadius: '$md',
   paddingHorizontal: '$4',
   paddingVertical: '$3',
-  fontWeight: '600',
 
   hoverStyle: {
     backgroundColor: '$secondaryHover',
@@ -74,15 +70,12 @@ export const OutlineButton = styled(Button, {
   backgroundColor: 'transparent',
   borderWidth: 1,
   borderColor: '$primary',
-  color: '$primary',
   borderRadius: '$md',
   paddingHorizontal: '$4',
   paddingVertical: '$3',
-  fontWeight: '600',
 
   hoverStyle: {
     backgroundColor: '$primary',
-    color: '$textInverse',
   },
 
   pressStyle: {
@@ -93,13 +86,11 @@ export const OutlineButton = styled(Button, {
 // Ghost button
 export const GhostButton = styled(Button, {
   backgroundColor: 'transparent',
-  color: '$textMuted',
   borderRadius: '$md',
   paddingHorizontal: '$4',
   paddingVertical: '$3',
 
   hoverStyle: {
     backgroundColor: '$surface',
-    color: '$text',
   },
 })

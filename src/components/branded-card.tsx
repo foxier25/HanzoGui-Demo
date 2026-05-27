@@ -5,7 +5,7 @@
  */
 
 import { Card, XStack, YStack, Text, Avatar, styled } from 'hanzogui'
-import { PrimaryButton, OutlineButton } from './BrandedButton'
+import { PrimaryButton, OutlineButton } from './branded-button'
 
 // Base card with brand styling
 export const BrandedCard = styled(Card, {

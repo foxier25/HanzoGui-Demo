@@ -6,7 +6,7 @@
  */
 
 import {
-  TamaguiProvider,
+  HanzoguiProvider,
   Theme,
   YStack,
   XStack,
@@ -23,13 +23,12 @@ import {
   SecondaryButton,
   OutlineButton,
   GhostButton,
-} from './components/BrandedButton'
+} from './components/branded-button'
 import {
-  BrandedCard,
   FeatureCard,
   UserCard,
   StatCard,
-} from './components/BrandedCard'
+} from './components/branded-card'
 
 function Header() {
   return (
@@ -307,7 +306,7 @@ function Footer() {
 
 export default function App() {
   return (
-    <TamaguiProvider config={config}>
+    <HanzoguiProvider config={config}>
       <Theme name="dark">
         <YStack
           flex={1}
@@ -322,6 +321,6 @@ export default function App() {
           <Footer />
         </YStack>
       </Theme>
-    </TamaguiProvider>
+    </HanzoguiProvider>
   )
 }
